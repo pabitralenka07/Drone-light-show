@@ -1,61 +1,73 @@
-# 🛸 Drone Show Portrait
+<div align="center">
 
-Turn any photo into a realistic, full-screen **drone light show** right in your browser — with a turning 3D drone globe, live portrait formation, single-stroke drone lettering, additive fireworks, and synthesized Web Audio firecracker sound.
+# 🛸✨ Drone Show Portrait
 
-> 🔒 **100% Private & Local** — Zero frameworks, zero build steps, zero API calls. Your photo never leaves your computer.
+**Turn any photo into a full-screen night-sky drone light show — right in your browser.**
+
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square)](#-tech--privacy)
+[![Pure JS](https://img.shields.io/badge/HTML%20%2B%20CSS%20%2B%20JS-Vanilla-f7df1e?style=flat-square)](#-project-structure)
+[![Local & Private](https://img.shields.io/badge/privacy-100%25%20local-blue?style=flat-square)](#-tech--privacy)
+
+*Thousands of glowing drones rise behind a city skyline, swirl into a turning 3D globe, form your portrait with live blinking & hair sway, write your name in single-stroke drone letters, and burst with fireworks & synthesized Web Audio firecracker sound.* 🎆🔊
+
+</div>
 
 ---
 
-## ✨ Features
+## 🌟 Highlights
 
-- **🌃 Night City Skyline**: Procedural skyline with city glow, antennas, and lit windows pre-rendered to an offscreen canvas.
-- **🧠 Smart Photo Analysis**:
-  - Automatic border background removal (4-cluster k-means + flood-fill around a protected face oval)
-  - YCbCr skin detection with luminance fallback for black-and-white photos
-  - Auto-crop for full-body or distant subjects
-  - Percentile & gamma exposure normalization so dark, bright, or low-contrast photos still read clearly
-- **✨ Realistic Drone Rendering**:
-  - Layered placement: silhouette edge → hex-grid skin fill → gradient-based hair & clothing line art → local-contrast facial feature gaps (eyes, brows, nostrils, smile)
-  - Crisp two-tone vector dots (`ctx.arc`) with subtle bottom fade
-  - Custom **single-stroke 4×6 vector drone font** (`A–Z`, `0–9`, `-`, `!`, `.`, `♥`)
-- **🌀 27-Second Continuous Show**:
-  - Launch spots behind the skyline → band-paired **Fibonacci sphere** → held portrait with subtle **breathing, hair sway, and blinking** → globe → return to launch
-- **🎆 Fireworks & Synthesized Sound**:
-  - Rockets, rings, gold willows, colored bursts, and radial flashes avoiding the portrait
-  - Live **Web Audio API** firecracker synthesis (whistles, hisses, thumps, rumbles, cracks, and stereo-panned crackles)
-- **📸 One-Click PNG Export**:
-  - **Save** renders a clean snapshot of the held portrait (`t = 14s`, eyes open) framed by 6 firework bursts and downloads `<name>-drone-show.png`.
+- 🌃 **Procedural City Skyline** — Pre-rendered offscreen skyline (`96.5%` horizon) with city glow, antennas, and lit windows.
+- 🧠 **Works on Any Photo** — Automatic 4-cluster k-means background removal, YCbCr skin + B&W luminance face detection, small-person auto-crop, and percentile + gamma exposure normalization.
+- 🛸 **Real Drone-Footage Look** — Spatial-hashed placement (`silhouette edge` → `hex skin grid` → `hair & clothes line art` → `17×17 local-contrast facial gaps`), crisp two-tone `ctx.arc` dots, and a smooth bottom dissolve.
+- 🔤 **Custom Single-Stroke Drone Font** — Crisp vector polylines for `A–Z`, `0–9`, `-`, `!`, `.`, and `♥` (up to 24 characters).
+- 🌀 **Alive Portrait Motion** — Subtle breathing, wind-swaying hair strands, and natural double-blinking eyes while holding.
+- 🎆 **Fireworks & Live Web Audio** — Additive-blended rockets, rings, and gold willows that avoid the face, paired with real-time synthesized whistles, thumps, rumbles, cracks, and stereo-panned crackles.
+- 📸 **Instant PNG Export** — Saves a clean snapshot of the held portrait (`t = 14s`, eyes open) framed by 6 firework bursts as `<name>-drone-show.png`.
+
+---
+
+## ⏱️ The 27-Second Show Loop
+
+| Time | Phase | What Happens |
+| :---: | :--- | :--- |
+| `0.0s – 1.2s` | 💡 **Power Up** | Drones light up in 10 rows behind the skyline |
+| `1.2s – 4.0s` | 🚀 **Lift Off** | Swirl upward into a band-paired 3D Fibonacci globe |
+| `4.0s – 4.8s` | 🌍 **Orbit** | Globe spins smoothly with perspective depth |
+| `4.8s – 8.3s` | ✨ **Formation** | Drones fly from the globe into your portrait & name |
+| `8.3s – 19.3s` | 🎭 **Hold & Live** | Portrait holds with breathing, hair sway & blinking |
+| `19.3s – 22.8s` | 🌐 **Reform** | Portrait dissolves back into the turning globe |
+| `22.8s – 27.0s` | 🛬 **Return** | Drones descend behind the skyline and fade out |
 
 ---
 
 ## 🚀 Quick Start
 
-1. **Clone the repository**
+1. **Clone the repo**
    ```bash
    git clone https://github.com/pabitralenka07/Drone-light-show.git
    cd Drone-light-show
    ```
-2. **Open `index.html`** directly in any modern browser (just double-click it — no server required).
-3. **Choose or drop a photo** (head-and-shoulders with even lighting works best) and optionally enter a name.
-4. Click the **speaker icon** (or press `M`) to enable firecracker sound!
+2. **Open `index.html`** — Double-click it in your file manager or open it in any modern browser (no server or build step needed).
+3. **Add your photo** — Click **Choose a photo** or **drag & drop** any image onto the page.
+4. **Turn on sound** — Click the 🔊 speaker icon (or press `M`) to hear the synthesized fireworks.
 
 ---
 
 ## 🎮 Controls & Shortcuts
 
-| Action | Button / Gesture | Keyboard |
+| Action | UI / Gesture | Shortcut |
 | :--- | :--- | :---: |
-| 📷 Choose photo | Photo icon / Drag & Drop anywhere | `U` |
-| 🔤 Set drone name | Name icon | `N` |
-| 🔁 Replay from start | Replay icon | `R` |
-| 💾 Save PNG snapshot | Save icon | `S` |
-| 🔊 Toggle sound | Sound icon | `M` |
-| ⚡ Jump to portrait reveal | Click / tap the sky | — |
+| 📷 **Choose photo** | Photo button / Drag & drop anywhere | `U` |
+| 🔤 **Set drone name** | Name button | `N` |
+| 🔁 **Replay show** | Replay button | `R` |
+| 💾 **Save PNG snapshot** | Save button | `S` |
+| 🔊 **Toggle sound** | Sound button | `M` |
+| ⚡ **Jump to reveal** | Click or tap the sky (`t = 4.8s`) | — |
 
 ### 🔗 URL Parameters
-You can also pre-fill the photo or name via query parameters:
+Pre-load a name or image path right from the address bar:
 ```text
-index.html?name=ALEX&photo=me.jpg
+index.html?name=ALEX%20♥&photo=me.jpg
 ```
 
 ---
@@ -64,20 +76,26 @@ index.html?name=ALEX&photo=me.jpg
 
 ```text
 Drone-light-show/
-├── index.html      # Full-screen canvas, welcome overlay & control bar
-├── style.css       # Night theme, glass pill toolbar & drag-drop styling
-├── drone-show.js   # Photo analysis, drone layout, 27s loop, fireworks & Web Audio
+├── index.html      # Full-screen <canvas>, welcome overlay & glass control bar
+├── style.css       # Night-sky layout, glass pill UI & drag-drop styling
+├── drone-show.js   # Image analysis, drone engine, 27s loop, fireworks & Web Audio
 ├── photo.js        # Optional embedded base64 photo (window.PHOTO_SRC)
+├── README.md       # Project documentation
 └── .gitignore      # Excludes OS and editor files
 ```
 
 ---
 
+## 🔒 Tech & Privacy
+
+- **100% Client-Side**: Built purely with vanilla HTML5 Canvas, CSS, and Web Audio API.
+- **No Uploads, No Tracking**: Photos are read locally in memory via `FileReader` and never leave your device.
+- **Self-Contained Mode**: Embed any photo directly in `photo.js` as `window.PHOTO_SRC = "data:image/jpeg;base64,...";` so `index.html` opens straight into your show when double-clicked.
+
+---
+
 ## 💡 Tips for Best Results
 
-- Use a **head-and-shoulders** photo with even lighting on the face.
-- Keep the name under **24 characters** (`A–Z`, `0–9`, `-`, `!`, `.`, `♥`).
-- Want to share a self-contained single-photo build? Embed a data URL in `photo.js`:
-  ```js
-  window.PHOTO_SRC = "data:image/jpeg;base64,...";
-  ```
+- 📸 A **head-and-shoulders photo** with even lighting on the face gives the sharpest portrait.
+- ✍️ Keep the drone name to **24 characters or fewer** (`A–Z`, `0–9`, `-`, `!`, `.`, `♥`).
+- 📱 Works smoothly on both **desktop and mobile** viewports (`devicePixelRatio` up to `2`).
